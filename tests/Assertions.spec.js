@@ -2,7 +2,7 @@ import{test,expect} from '@playwright/test';
 
 //toHaveURL |toBeVisible| toBeEnabled| toBeDisabled| toBeChecked| toHaveText| toHaveCount| toHaveValue| toHaveAttribute| toConatainText
 
-test.only('Playwright_Assertions', async({page})=>{
+test('Playwright_Assertions', async({page})=>{
 
 await page.goto('https://testautomationpractice.blogspot.com/');
 await page.getByText('PlaywrightPractice').click();
